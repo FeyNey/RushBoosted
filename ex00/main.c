@@ -6,7 +6,7 @@
 /*   By: acoste <acoste@student.42perpignan.fr>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/20 22:29:13 by acoste            #+#    #+#             */
-/*   Updated: 2025/09/20 23:25:17 by acoste           ###   ########.fr       */
+/*   Updated: 2025/09/21 17:21:22 by acoste           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@ void	rush(int x, int y);
 
 int	main(void)
 {
-	rush(5, 10);
+	rush(5, 5);
 	return (0);
 }

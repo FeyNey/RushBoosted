@@ -6,7 +6,7 @@
 /*   By: acoste <acoste@student.42perpignan.fr>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/20 22:29:08 by acoste            #+#    #+#             */
-/*   Updated: 2025/09/21 01:08:40 by acoste           ###   ########.fr       */
+/*   Updated: 2025/09/21 17:20:48 by acoste           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ void	ft_condition(int x, int y, int i, int j)
 		ft_putchar(' ');
 }
 
-void	rush04(int x, int y)
+void	rush(int x, int y)
 {
 	int	i;
 	int	j;
